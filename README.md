@@ -14,7 +14,7 @@ Entry for the make.fun bounty **[Sell Ice to a Penguin in One Line](https://make
 
 ## How it works
 
-`main.py` writes the fixed pitch line to `/output/entry.txt`. No network, no randomness, no environment input — every run produces byte-identical output.
+`main.py` writes the fixed pitch line to `/output/entry.txt`. No network, no randomness, no environment input — every run produces byte-identical output. Run it locally with `OUTPUT_DIR` pointed at a scratch folder to check the line without touching `/output`.
 
 ```sh
 python3 main.py
