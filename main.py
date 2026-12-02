@@ -22,6 +22,9 @@ def main() -> int:
     if not (1 <= len(ENTRY) <= MAX_CHARS):
         print(f"entry is {len(ENTRY)} chars, must be 1..{MAX_CHARS}", file=sys.stderr)
         return 1
+    if "\n" in ENTRY:
+        print("entry must be a single line", file=sys.stderr)
+        return 1
     if not ENTRY.strip():
         print("entry is only whitespace", file=sys.stderr)
         return 1
