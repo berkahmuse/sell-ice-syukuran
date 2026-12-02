@@ -10,7 +10,7 @@ Entry for the make.fun bounty **[Sell Ice to a Penguin in One Line](https://make
 
 > Look, selling ice to a penguin is the oldest joke in sales — which is exactly why this cube is already sold out everywhere else. I saved you the last one.
 
-154 characters. The angle: a meta joke on the premise itself — selling ice to a penguin *is* the oldest joke in sales — flipped into scarcity and FOMO: the cube is sold out everywhere else, and the last one was saved for this penguin. No snow, cold, or fish cliches; a clean setup and a sharp turn.
+154 characters. The angle: a meta joke on the premise itself — selling ice to a penguin *is* the oldest joke in sales — flipped into scarcity and FOMO: the cube is sold out everywhere else, and the last one was saved for this penguin. The setup names the cliche out loud, then the turn makes it the reason to buy. No snow, cold, or fish cliches; a clean setup and a sharp turn.
 
 ## How it works
 

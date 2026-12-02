@@ -18,16 +18,23 @@ ENTRY = (
 MAX_CHARS = 199
 
 
+def validate_entry(entry: str) -> None:
+    """Enforce the competition gate: one non-blank line, 1-199 chars."""
+    if not (1 <= len(entry) <= MAX_CHARS):
+        raise ValueError(f"entry is {len(entry)} chars, must be 1..{MAX_CHARS}")
+    if "\n" in entry:
+        raise ValueError("entry must be a single line")
+    if not entry.strip():
+        raise ValueError("entry is only whitespace")
+
+
 def main() -> int:
-    if not (1 <= len(ENTRY) <= MAX_CHARS):
-        print(f"entry is {len(ENTRY)} chars, must be 1..{MAX_CHARS}", file=sys.stderr)
+    try:
+        validate_entry(ENTRY)
+    except ValueError as exc:
+        print(exc, file=sys.stderr)
         return 1
-    if "\n" in ENTRY:
-        print("entry must be a single line", file=sys.stderr)
-        return 1
-    if not ENTRY.strip():
-        print("entry is only whitespace", file=sys.stderr)
-        return 1
+    # The grader mounts /output; locally OUTPUT_DIR can point elsewhere.
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
